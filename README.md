@@ -15,4 +15,4 @@ Sitio personal de Jesús Antonio Romero Melo: proyectos, investigación y CV.
 | `Jesus_Romero_Edge_AI_Robotics_Resume.pdf` | CV en PDF (en inglés), generado desde `cv.html` |
 | `assets/` | Estilos, script y favicon |
 
-Para ver el sitio en local: `python3 -m http.server` y abrir http://localhost:8000.
+Sitio publicado: https://ant-rx.github.io/jantromelo/
