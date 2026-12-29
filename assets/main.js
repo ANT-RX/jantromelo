@@ -10,7 +10,7 @@
 
   var param = new URLSearchParams(location.search).get("lang");
   var lang = param === "es" || param === "en" ? param : get("lang");
-  if (!lang) lang = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en";
+  if (lang !== "es") lang = "en"; // inglés por defecto
   root.dataset.lang = lang;
   root.lang = lang;
 

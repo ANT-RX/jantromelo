@@ -89,6 +89,26 @@ a.card:hover{opacity:1;border-color:var(--border);transform:translateY(-2px)}
 .rows .t{display:block;font-weight:600;font-size:18px;line-height:1.4}
 .rows .m{display:block;margin-top:6px;color:var(--muted);font-size:15px}
 
+.role{margin:14px 0 0;font-family:var(--display);font-weight:500;font-size:clamp(22px,3vw,28px);line-height:1.2;letter-spacing:-.02em;color:var(--accent-text)}
+.print-only{display:none}
+.featured h3{line-height:1.2}
+.big{font-size:32px;margin-bottom:28px}
+.hero .role+.lead{margin-top:24px}
+section[id]{scroll-margin-top:104px}
+.card .chips{margin-top:18px}
+.facts{margin:0;gap:24px}
+.facts dt{font-weight:600;font-size:14px}
+.facts dd{margin:4px 0 0}
+.minor{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px 40px;margin-top:28px}
+.minor p{margin:0;font-size:15px}
+.skills{margin:0;border-bottom:1px solid var(--line)}
+.skills>div{display:flex;flex-wrap:wrap;gap:10px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.skills dt{flex:0 0 240px;font-weight:600}
+.skills dd{flex:1 1 280px;margin:0}
+.skills .chip{font-size:13px;color:var(--ink)}
+.skills .learning .chip{border-style:dashed;color:var(--muted)}
+.now .yr{flex-basis:130px}
+
 /* Proyectos */
 .featured{display:flex;flex-wrap:wrap;border-radius:24px;background:var(--surface);border:1px solid var(--line);overflow:hidden}
 .featured .panel{flex:1 1 380px;min-height:300px;background:var(--soft);color:var(--soft-text);padding:32px;display:flex;flex-direction:column;justify-content:center}
@@ -149,6 +169,8 @@ a.card:hover{opacity:1;border-color:var(--border);transform:translateY(-2px)}
 .timeline .when{margin:0;font-family:var(--mono);font-size:12px;color:var(--accent-text)}
 .timeline h3{margin:4px 0 0;font-weight:600;font-size:18px}
 .timeline p.d{margin:6px 0 0;color:var(--muted);font-size:15px}
+.timeline ul.d{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.timeline li+li{margin-top:4px}
 aside .card h2{margin:0 0 14px;font:500 12px var(--mono);color:var(--subtle);letter-spacing:.08em;text-transform:uppercase}
 aside .card p{margin:6px 0 0;font-size:15px}
 aside .card p:first-of-type{margin-top:0}
@@ -171,5 +193,29 @@ footer .wrap{padding-top:32px;padding-bottom:32px;font-size:14px;color:var(--sub
   body{background:#fff;color:#000}
   main{padding:0}
   .card,.edu,.proj,.tile{border-color:#ccc}
+  .print-only{display:block;margin:6pt 0 0;font-size:10.5pt}
+  @page{size:letter;margin:14mm 15mm}
+  body{font-size:10.5pt;line-height:1.4}
+  .wrap{max-width:none;padding:0}
+  h1{font-size:26pt}
+  .role{font-size:14pt;margin-top:4pt}
+  .lead{font-size:10.5pt;margin-top:8pt;max-width:none;color:#333}
+  h2{font-size:14pt;margin-bottom:8pt}
+  .cv-cols{display:block;margin-top:14pt}
+  .cv-cols>section>h2[style]{margin-top:14pt!important}
+  .timeline{gap:9pt;padding-left:0;border:0}
+  .timeline>div,.edu,aside .card{break-inside:avoid}
+  h2{break-after:avoid}
+  .timeline h3{font-size:11pt;margin-top:1pt}
+  .timeline ul.d,.edu .d,aside .card p{font-size:10.5pt;color:#333}
+  .timeline ul.d{margin-top:3pt}
+  .timeline li+li{margin-top:1pt}
+  .edu{padding:0;border:0}
+  .edu .t{font-size:11pt;margin-top:1pt}
+  .cv-cols>aside{display:block;margin-top:14pt}
+  aside .card{padding:0;border:0;margin-bottom:10pt}
+  aside .card h2{font:600 14pt var(--display);letter-spacing:-.02em;text-transform:none;color:#000;margin-bottom:4pt}
+  aside .card p{margin-top:2pt}
+  aside .card .k{margin-top:4pt;font-size:10.5pt;color:#000}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
